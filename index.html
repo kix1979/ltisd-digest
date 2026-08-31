@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>LTISD Daily Digest</title>
+<!-- last-updated: 2026-08-31 -->
+<style>
+  :root {
+    --ink: #2c2c2a;
+    --ink-soft: #5f5e5a;
+    --ink-muted: #888780;
+    --line: #e5e3db;
+    --card: #ffffff;
+    --page: #f7f6f2;
+    --red-line: #e24b4a;
+    --red-text: #791f1f;
+    --amber-bg: #faeeda;
+    --amber-line: #ef9f27;
+    --amber-text: #633806;
+    --blue-bg: #e6f1fb;
+    --blue-text: #0c447c;
+    --coral-bg: #faece7;
+    --coral-text: #712b13;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--page);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+  }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  .masthead {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--ink);
+  }
+  .masthead h1 { font-size: 20px; font-weight: 600; margin: 0; }
+  .masthead .date { font-size: 13px; color: var(--ink-muted); }
+  .section { margin-bottom: 28px; }
+  .section-label {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--ink-muted);
+    margin: 0 0 10px;
+  }
+  .action-card {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--red-line);
+    border-radius: 0 8px 8px 0;
+    padding: 10px 14px;
+    margin-bottom: 8px;
+  }
+  .action-card.amber { border-left-color: var(--amber-line); }
+  .action-card.neutral { border-left-color: var(--ink-muted); }
+  .action-card .icon { font-size: 16px; line-height: 1.4; }
+  .action-card .icon.red { color: var(--red-text); }
+  .action-card .icon.amber { color: var(--amber-text); }
+  .action-card .icon.neutral { color: var(--ink-muted); }
+  .action-card .title { font-size: 14px; margin: 0; }
+  .action-card .meta { font-size: 12px; color: var(--ink-soft); margin: 2px 0 0; }
+
+  .kids-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 500px) { .kids-grid { grid-template-columns: 1fr; } }
+  .kid-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .kid-header { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .avatar {
+    width: 30px; height: 30px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 600; font-size: 13px; flex-shrink: 0;
+  }
+  .avatar.dylan { background: var(--blue-bg); color: var(--blue-text); }
+  .avatar.hendrix { background: var(--coral-bg); color: var(--coral-text); }
+  .kid-name { font-size: 14px; font-weight: 600; margin: 0; }
+  .kid-school { font-size: 12px; color: var(--ink-muted); margin: 0; }
+  .event-row {
+    display: flex; justify-content: space-between; gap: 8px;
+    font-size: 13px; padding: 6px 0; border-bottom: 1px solid var(--line);
+  }
+  .event-row:last-child { border-bottom: none; }
+  .event-date { color: var(--ink-soft); white-space: nowrap; font-size: 12px; }
+  .conflict-badge {
+    display: inline-flex; align-items: center; gap: 5px;
+    background: var(--amber-bg); color: var(--amber-text);
+    border-radius: 6px; padding: 3px 8px; font-size: 11px;
+    margin: 4px 0 6px;
+  }
+  .fyi-list { background: var(--card); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .fyi-row {
+    display: flex; justify-content: space-between; gap: 8px;
+    padding: 9px 14px; font-size: 13px; color: var(--ink-soft);
+    border-bottom: 1px solid var(--line);
+  }
+  .fyi-row:last-child { border-bottom: none; }
+  .fyi-row .date { color: var(--ink-muted); font-size: 12px; white-space: nowrap; }
+  .district-row { font-size: 13px; color: var(--ink-soft); padding: 4px 0; }
+  .footer {
+    margin-top: 24px; padding-top: 12px; border-top: 1px solid var(--line);
+    font-size: 11px; color: var(--ink-muted);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="masthead">
+    <h1>LTISD Daily Digest</h1>
+    <span class="date">Aug 31, 2026</span>
+  </div>
+
+  <div class="section">
+    <p class="section-label">Needs action</p>
+        <div class="action-card">
+      <span class="icon red">&#9888;</span>
+      <div>
+        <p class="title">Dylan &mdash; unexcused absence recorded</p>
+        <p class="meta">8/28 &mdash; check the Attendance tile in Skyward if not already resolved</p>
+      </div>
+    </div>
+    <div class="action-card">
+      <span class="icon red">&#9888;</span>
+      <div>
+        <p class="title">Hendrix &mdash; unexcused absence recorded</p>
+        <p class="meta">8/27 &mdash; check the Attendance tile in Skyward if not already resolved</p>
+      </div>
+    </div>
+    <div class="action-card amber">
+      <span class="icon amber">&#128337;</span>
+      <div>
+        <p class="title">Dylan &mdash; booster club membership invite</p>
+        <p class="meta">8/26 &mdash; no deadline stated, but worth a decision</p>
+      </div>
+    </div>
+    <div class="action-card neutral">
+      <span class="icon neutral">?</span>
+      <div>
+        <p class="title">Unclear campus &mdash; game day tribute shirt fundraiser</p>
+        <p class="meta">8/28 &mdash; likely LTHS-related (Odin Hensley), not confirmed</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <p class="section-label">Upcoming games and events</p>
+    <div class="kids-grid">
+      <div class="kid-card">
+        <div class="kid-header">
+          <div class="avatar dylan">D</div>
+          <div>
+            <p class="kid-name">Dylan</p>
+            <p class="kid-school">Hudson Bend Middle</p>
+          </div>
+        </div>
+        <div class="event-row"><span>Orchestra fundraiser: Snap!</span><span class="event-date">Tue Sep 1</span></div>
+        <div class="conflict-badge">&#9889; Same day as Hendrix</div>
+        <div class="event-row"><span>HBMS football (this week)</span><span class="event-date">See email</span></div>
+        <div class="event-row"><span>Staff / student holiday</span><span class="event-date">Sep 7</span></div>
+        <div class="event-row"><span>Student holiday / staff PD</span><span class="event-date">Sep 21</span></div>
+        <div class="event-row"><span>Dance popcorn fundraiser</span><span class="event-date">Sep 22</span></div>
+      </div>
+      <div class="kid-card">
+        <div class="kid-header">
+          <div class="avatar hendrix">H</div>
+          <div>
+            <p class="kid-name">Hendrix</p>
+            <p class="kid-school">Lake Travis High</p>
+          </div>
+        </div>
+        <div class="event-row"><span>DECA, FFA kickoff, volleyball vs Cedar Park</span><span class="event-date">Tue Sep 1</span></div>
+        <div class="conflict-badge">&#9889; Same day as Dylan</div>
+        <div class="event-row"><span>Club fair, 9th/JV football vs Weiss</span><span class="event-date">Thu Sep 3</span></div>
+        <div class="event-row"><span>Varsity football @ Weiss</span><span class="event-date">Fri Sep 4</span></div>
+        <div class="event-row"><span>Cross country, volleyball tourney</span><span class="event-date">Sat Sep 5</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <p class="section-label">FYI</p>
+    <div class="fyi-list">
+      <div class="fyi-row"><span>Dylan &mdash; report card posted</span><span class="date">8/28</span></div>
+      <div class="fyi-row"><span>Hendrix &mdash; report card posted</span><span class="date">8/28</span></div>
+      <div class="fyi-row"><span>Hendrix &mdash; absence request processed</span><span class="date">8/31</span></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <p class="section-label">District</p>
+    <div class="district-row">Superintendent YouTube live &mdash; recording available (8/28)</div>
+  </div>
+
+  <div class="footer">
+    Lake Travis ISD digest for Dylan (Hudson Bend Middle) and Hendrix (Lake Travis High). Generated from Gmail and district calendars.
+  </div>
+
+</div>
+</body>
+</html>
